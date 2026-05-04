@@ -1,0 +1,3 @@
+{
+  "/api/habit/create/route": "app/api/habit/create/route.js"
+}

@@ -1,0 +1,18 @@
+version: "3.9"
+
+services:
+  user-service:
+    build: ./services/user-service
+    ports:
+      - "3001:3001"
+    environment:
+      - DATABASE_URL=postgresql://neondb_owner:npg_sZlgazHny45K@ep-morning-lake-aot4nfrz.c-2.ap-southeast-1.aws.neon.tech/neondb?sslmode=require
+    restart: always
+
+  habit-service:
+    build: ./services/habit-service
+    ports:
+      - "3002:3002"
+    environment:
+      - DATABASE_URL=postgresql://neondb_owner:npg_sZlgazHny45K@ep-morning-lake-aot4nfrz.c-2.ap-southeast-1.aws.neon.tech/neondb?sslmode=require
+    restart: always
